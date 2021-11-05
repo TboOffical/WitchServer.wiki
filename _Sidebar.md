@@ -1,0 +1,1 @@
+New Updates On Fridays and On weekends
