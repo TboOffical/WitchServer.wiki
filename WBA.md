@@ -41,3 +41,22 @@ func main(){
 7) Now comes the moment of truth. Run your witch server and visit your route. Do you see the date?
 
 If you need any help with setting up WBA. Make sure to post about it in the discussions tab so someone can help you ;) 
+
+
+# WBA Functions and Constants
+
+### (func) request_type
+Usage: ```request_type()``` <br>
+Returns:  One of the Request Types<br>
+**Example** ↴
+``` go
+if request_type() == request_get {
+	fmt.Println("test")
+}
+```
+
+### (consts) Request Types
+```request_get``` : string("get")<br>
+```request_post``` : string("post")<br>
+```request_unkown``` : string("unknown")<br>
+
